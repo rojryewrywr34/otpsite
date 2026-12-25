@@ -61,7 +61,7 @@ AX_UA = (
     "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36"
 )
-AX_DEFAULT_KEY = "b6dccf2e5692a13cbc492e1ecc4d495bbca95568"
+AX_DEFAULT_KEY = "a9d77d0c6281ab7e3dc5634e3a28bea7"
 
 # --------------------------------------------------------------------------- #
 #  Data
