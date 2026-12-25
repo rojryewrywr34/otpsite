@@ -1545,8 +1545,6 @@ td.num{font-variant-numeric:tabular-nums}
 
 /* receive */
 .recv-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
-.recv-tag{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;
-  font-size:12.5px;font-weight:700;border:1px solid var(--brand-200);background:var(--brand-50);color:var(--brand-700)}
 .recv-tag.green{border-color:var(--green-100);background:#f0fdf4;color:#15803d}
 html[data-theme="dark"] .recv-tag.green{background:#0d2317;border-color:#14532d;color:#4ade80}
 .timer-label{color:#dc2626;font-weight:600;white-space:nowrap}
@@ -1936,7 +1934,7 @@ BASE = r"""<!doctype html>
     </div>
     <div class="footer-bottom">
       <span>&copy; {{ year }} OnlineSMS. All rights reserved.</span>
-      <span><a href="/faq">Terms and conditions</a> &middot; <a href="/faq">Privacy policy</a> &middot; <a href="/faq">Refund policy</a> &middot; <a href="/admin">Admin</a></span>
+      <span><a href="/faq">Terms and conditions</a> &middot; <a href="/faq">Privacy policy</a> &middot; <a href="/faq">Refund policy</a></span>
     </div>
   </div>
 </footer>
@@ -2291,7 +2289,6 @@ RECEIVE_TPL = r"""
     <div>
       <div class="panel">
         <div class="recv-tags">
-          <span class="recv-tag">{{ svc.icon }} {{ svc.name }}</span>
           <span class="recv-tag green">{{ country.flag }} {{ country.name }} · 15 min</span>
         </div>
         <div class="phone-row">
