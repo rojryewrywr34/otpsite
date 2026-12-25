@@ -517,7 +517,7 @@ def _migrate_users(con):
 
 
 def _seed_admin(con):
-    """Default admin login: admin / Admin@123 (change it in /admin/settings)."""
+    """Default admin login: RedxAdmin / RedxAdmin@123 (change it in /admin/settings)."""
     row = con.execute("SELECT value FROM settings WHERE key = 'admin_user'").fetchone()
     if not row or not row[0]:
         con.execute("INSERT OR REPLACE INTO settings(key, value) VALUES('admin_user', 'admin')")
