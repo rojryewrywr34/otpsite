@@ -1398,8 +1398,6 @@ p.sec-sub{margin:0 auto 32px;max-width:640px;text-align:center;font-size:15px;li
 
 /* home country cards (free numbers) */
 .cty-head{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:-8px 0 20px}
-.cty-head-svc{display:inline-flex;align-items:center;gap:6px;padding:5px 14px;border-radius:999px;
-  background:var(--brand-50);border:1px solid var(--brand-200);color:var(--brand-700);font-weight:700;font-size:13.5px}
 .cty-head-note{font-size:13px;color:var(--g500)}
 .cty-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
 .cty-card{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;
@@ -2058,7 +2056,6 @@ HOME_TPL = r"""
     <p class="sec-sub">Pick a country — a number is allocated for 15 minutes and incoming SMS appears live</p>
     {% if top_svc and cards %}
     <div class="cty-head">
-      <span class="cty-head-svc">{{ top_svc.icon }} {{ top_svc.name }}</span>
       <span class="cty-head-note">Most ranges · {{ cards|length }} countries</span>
     </div>
     <div class="cty-grid">
