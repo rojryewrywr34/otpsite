@@ -1563,7 +1563,6 @@ html[data-theme="dark"] .recv-tag.green{background:#0d2317;border-color:#14532d;
 .msg .sender{font-size:11px;font-weight:700;color:var(--brand-600);text-transform:uppercase;letter-spacing:.4px}
 .msg .text{font-size:15px;margin-top:4px;word-break:break-word;color:var(--g800)}
 .empty{padding:26px;text-align:center;color:var(--g400);border:1px dashed var(--line);border-radius:12px;font-size:14px}
-.recv-actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
 
 /* auth */
 .auth-card{max-width:420px;margin:40px auto 64px;background:var(--card);border:1px solid var(--line-soft);
@@ -2298,14 +2297,6 @@ RECEIVE_TPL = r"""
         <div class="timer-row">
           <span class="timer-label">Expires in <span class="timer-val" id="timer">--:--</span></span></span>
           <div class="bar"><i id="bar"></i></div>
-        </div>
-        <div class="recv-actions">
-          <form method="post" action="/cancel/{{ order['id'] }}">
-            <button class="btn btn-outline btn-sm" type="submit">Cancel number</button>
-          </form>
-          <form method="post" action="/extend/{{ order['id'] }}">
-            <button class="btn btn-outline btn-sm" type="submit">Extend +15 min{% if extend_price > 0 %} - ${{ '%.2f'|format(extend_price) }}{% endif %}</button>
-          </form>
         </div>
       </div>
 
