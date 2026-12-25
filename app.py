@@ -2310,11 +2310,6 @@ RECEIVE_TPL = r"""
       </div>
 
       <div class="panel" style="margin-top:16px">
-        <h3>How to use it</h3>
-        <p>Open {{ svc.name }}, enter the number above in the phone field and request a code. The message appears on this page automatically — usually within 5–20 seconds.</p>
-      </div>
-
-      <div class="panel" style="margin-top:16px">
         <h3>Order details</h3>
         <p style="margin:0">Order <b>#{{ order['id'] }}</b> · range <code>{{ order['range_code'] or order['rid'] or '—' }}</code> · price <b>{% if order['price'] and order['price'] > 0 %}${{ '%.2f'|format(order['price']) }}{% else %}Free{% endif %}</b></p>
       </div>
